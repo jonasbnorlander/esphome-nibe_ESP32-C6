@@ -43,6 +43,7 @@ ota:
 
 wifi:
   # WiFi will be configured via captive portal on first boot
+  power_save_mode: none
   ap:
     ssid: "espnibe"
     password: "bJhPXchn93Ux"
