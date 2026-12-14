@@ -13,11 +13,17 @@ esp32:
   framework:
     type: esp-idf
 
-external_components:
-  - source: 
-      type: git
-      url: https://github.com/tudstudent/esphome-nibe
+# external_components:
+#  - source: 
+#     type: git
+#      url: https://github.com/tudstudent/esphome-nibe
 
+external_components:
+  - source:
+      type: git
+      url: https://github.com/elupus/esphome-nibe.git
+      ref: v4.1.0 # Optional: omit 'ref' to pull the latest main branch, or pin v4.1.0
+    components: [ nibegw ]
 
 
 # Enable logging
