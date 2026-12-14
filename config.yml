@@ -5,7 +5,7 @@ substitutions:
 esphome:
   name: espnibe
   friendly_name: NIBE_ESP
-  platformio_options:
+  # platformio_options:
   #  flash_size: 4MB
 
 esp32:
