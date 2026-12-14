@@ -6,10 +6,11 @@ esphome:
   name: espnibe
   friendly_name: NIBE_ESP
   platformio_options:
-    flash_size: 4MB
+  #  flash_size: 4MB
 
 esp32:
   variant: ESP32C6
+  flash_size: 4MB
   framework:
     type: esp-idf
 
